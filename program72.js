@@ -1,7 +1,7 @@
 function CountWords(str)
 {
     let words = str.split(" ");
-    return words.length;
+    return words.length;   
 }
 
 function main()
