@@ -2,7 +2,7 @@ function SmallestDigit(num)
 {
     let min = 9;
 
-    while(num > 0)
+    while(num > 0)  
     {
         let digit = num % 10;
 
