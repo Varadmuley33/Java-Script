@@ -1,5 +1,5 @@
 function SumArray(arr)
-{
+{  
     let sum = 0;
     let i = 0;
 
