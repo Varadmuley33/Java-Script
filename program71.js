@@ -1,4 +1,4 @@
-function CheckPalindrome(str)
+function CheckPalindrome(str)   
 {
     let rev = "";
     let i = 0;
