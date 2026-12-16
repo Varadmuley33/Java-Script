@@ -2,7 +2,7 @@ function MinArray(arr)
 {
     let min = arr[0];
     let i = 0;
-
+  
     for(i = 0; i < arr.length; i++)
     {
         if(arr[i] < min)
