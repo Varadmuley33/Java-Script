@@ -1,7 +1,7 @@
 function SumEven(arr)
 {
     let sum = 0;
-    let i = 0;
+    let i = 0;   
 
     for(i = 0; i < arr.length; i++)
     {
