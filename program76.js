@@ -2,7 +2,7 @@ function CheckNumber(num)
 {
     if(num > 0)
     {
-        return "Positive";
+        return "Positive";   
     }
     else if(num < 0)
     {
