@@ -1,7 +1,7 @@
 
 function main()
 {
-    let iCnt = 0;
+    let iCnt = 0;  
 
     for(iCnt = 1; iCnt <= 5 ; iCnt++)
     {
