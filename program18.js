@@ -1,6 +1,6 @@
 
 function main()
-{
+{  
     let iCnt = 0;
 
     iCnt = 1;
