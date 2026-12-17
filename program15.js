@@ -3,7 +3,7 @@ function main()
 {
     let No1 = 10, No2 = 15;
 
-    if(No1 > No2)
+    if(No1 > No2)  
     {
         console.log("No1 is max");
     }
