@@ -2,7 +2,7 @@ function CheckEvenOdd(No)
 {
     if((No % 2) == 0)
     {
-        console.log("It is even number");
+        console.log("It is even number");   
     }
     else
     {
