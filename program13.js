@@ -5,7 +5,7 @@ function Display(no)
     console.log("Jay ganesh..." + no);  
     return ++no;
 }
-
+  
 function main()
 {
     let iRet = 0 ;
