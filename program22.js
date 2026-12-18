@@ -9,7 +9,7 @@ function DisplayFactors(No)
         {
             console.log(iCnt);
         }
-    }
+    }   
 
 }
 
