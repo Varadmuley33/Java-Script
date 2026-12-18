@@ -1,6 +1,6 @@
 function CheckPerfect(No)
 {
-    let iSum = 0;
+    let iSum = 0;   
     let iCnt = 0;
 
     for(iCnt = 1 ; iCnt <= No/2 ; iCnt++)
