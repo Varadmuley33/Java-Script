@@ -1,7 +1,7 @@
 
 function main()
 {
-    let iValue = 721;
+    let iValue = 721;   
     
     console.log(iValue);
     console.log(typeof(iValue));
