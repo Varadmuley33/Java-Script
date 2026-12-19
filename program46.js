@@ -5,7 +5,7 @@ class Demo
         console.log("Inside Construcor");
     }
 }
-
+   
 function main()
 {
     let obj = new Demo();
