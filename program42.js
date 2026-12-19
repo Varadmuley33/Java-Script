@@ -1,7 +1,7 @@
 
 function main()
 {
-   const Arr = [10,20,30,40,50];
+   const Arr = [10,20,30,40,50];   
 
    let iCnt = 0 ;
 
