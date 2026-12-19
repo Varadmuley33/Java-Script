@@ -1,6 +1,6 @@
 
 function Display(Brr)
-{
+{   
    let iCnt = 0 ;
 
    for(iCnt = 0 ; iCnt < Brr.length; iCnt ++)
