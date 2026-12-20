@@ -5,7 +5,7 @@ function main()
 
    console.log(typeof(obj));
 
-   console.log(obj.length);
+   console.log(obj.length);  
 }
 
 main();
