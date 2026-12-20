@@ -2,7 +2,7 @@
 
 Addition = (A,B) => A+B;   //bracket kadhlaa
 
-/*
+/*   
 function Addition (A,B)
 {   
     return A+B;
