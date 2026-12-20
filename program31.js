@@ -2,7 +2,7 @@ function SumDigits(No)
 {
     let iSum = 0;
     let iDigit = 0 ;
-
+   
     while(No != 0)
     {
         iDigit = No % 10;
