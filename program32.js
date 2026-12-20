@@ -3,7 +3,7 @@ function Addition (A,B)
     return A+B;
 
 }
-function main()
+function main()   
 {
     let Ret = 0;
     Ret = Addition (10,11);
