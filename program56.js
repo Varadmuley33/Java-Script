@@ -1,7 +1,7 @@
 
 function main()
 {
-    let str = "Hello";
+    let str = "Hello";   
     let iCnt = 0 ;
     let iCount = 0 ;
     
