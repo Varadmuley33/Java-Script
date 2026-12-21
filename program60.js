@@ -1,7 +1,7 @@
 
 function main()
 {
-    let str = "Hello";
+    let str = "Hello";   
     console.log(typeof(str));
     console.log(str.charAt(0));
     console.log(str.charAt(1));
