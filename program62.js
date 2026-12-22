@@ -8,7 +8,7 @@ function main()
     console.log(str);
 
 }
-
+   
 main();
 
   
