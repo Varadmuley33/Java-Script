@@ -1,7 +1,7 @@
 function MaxArray(arr)
 {
     let max = arr[0];
-    let i = 0;
+    let i = 0;   
 
     for(i = 0; i < arr.length; i++)
     {
