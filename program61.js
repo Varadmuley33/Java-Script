@@ -5,7 +5,7 @@ function main()
 
     console.log(Arr);
     console.log(typeof(Arr));
-    console.log(Arr.length);
+    console.log(Arr.length);   
 }
 
 main();
