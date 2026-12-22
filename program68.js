@@ -1,7 +1,7 @@
 function CountVowels(str)
 {
     let count = 0;
-    let i = 0;
+    let i = 0;  
 
     for(i = 0; i < str.length; i++)
     {
