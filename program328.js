@@ -2,7 +2,7 @@ let data = "Marvellous";
 
 
 console.log(data);
-console.log(typeof(data));
+console.log(typeof(data));   
 
 let str = 'A';
 
