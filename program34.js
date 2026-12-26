@@ -1,7 +1,7 @@
 // Fat Arrow function
 
 Addition = (A,B) => A+B;   //bracket kadhlaa
-
+  
 /*   
 function Addition (A,B)  
 {   
