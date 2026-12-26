@@ -6,4 +6,4 @@ function Display(no)
 }
 
 Display(11);
-Display("Marvellous");
+Display("Marvellous");  
